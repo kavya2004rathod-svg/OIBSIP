@@ -63,3 +63,42 @@ This project demonstrates how Python-based analysis and visualization can help e
 
 **Internship:** Oasis Infobyte Data Analytics Internship  
 **Task:** Level 1 — Task 1: Retail Sales EDA
+
+
+
+
+
+
+## Task 2: Data Cleaning
+
+**Internship:** Oasis Infobyte Data Analytics Internship  
+**Level:** Level 1  
+**Task:** Task 3 — Cleaning Data
+
+### Project Overview
+This project focuses on cleaning and preparing the Titanic dataset using Python and Pandas.
+
+### Steps Performed
+- Inspected the dataset structure, data types, missing values, and duplicate rows.
+- Removed duplicate rows.
+- Filled missing age values using the median.
+- Filled missing embarkation values using the mode.
+- Dropped the `deck` column because it contained a high percentage of missing values.
+- Identified potential outliers in age and fare using the IQR method and visualized them with box plots.
+- Standardized text values and checked data types.
+- Compared the dataset before and after cleaning.
+
+### Results
+- Original dataset: 891 rows and 15 columns.
+- Cleaned dataset: 780 rows and 14 columns.
+- Missing values after cleaning: 0.
+- Duplicate rows after cleaning: 0.
+
+Potential outliers were retained because they may represent valid observations.
+
+### Files
+- `Kavya_N_Y_Task2.ipynb` — notebook containing the cleaning process.
+- `titanic_cleaned.csv` — cleaned dataset.
+
+### Conclusion
+The project demonstrates how data cleaning improves dataset consistency and prepares data for further analysis. Some limitations remain: removing duplicate rows may remove distinct records with identical values, and filling missing values can affect later analysis.
