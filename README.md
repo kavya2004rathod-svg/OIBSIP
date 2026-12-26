@@ -102,3 +102,39 @@ Potential outliers were retained because they may represent valid observations.
 
 ### Conclusion
 The project demonstrates how data cleaning improves dataset consistency and prepares data for further analysis. Some limitations remain: removing duplicate rows may remove distinct records with identical values, and filling missing values can affect later analysis.
+
+
+
+
+
+## Level 1 — Task 2: Customer Segmentation Analysis
+
+### Project Overview
+This project uses the Mall Customers dataset to group customers according to their annual income and spending score.
+
+### Tools and Technologies
+- Python
+- Pandas and NumPy
+- Matplotlib
+- Scikit-learn
+- Google Colab
+- K-Means Clustering
+
+### Steps Performed
+1. Loaded and explored the customer dataset.
+2. Checked for missing values and duplicate records.
+3. Performed exploratory data analysis and visualised customer characteristics.
+4. Standardised annual income and spending score using `StandardScaler`.
+5. Used the Elbow Method to help select the number of clusters.
+6. Applied K-Means clustering with five clusters.
+7. Visualised the customer segments and cluster centres.
+8. Created a bar chart showing the number of customers in each cluster.
+9. Generated a summary of customer counts, average age, annual income, and spending score.
+
+### Conclusion
+The analysis identified five customer segments with different income and spending patterns. These segments can help businesses better understand customer behaviour and develop targeted marketing strategies.
+
+### Project Files
+- `Kavya_N_Y_Task3_Customer_Segmentation.ipynb`
+- `Kavya_N_Y_Task3_Customer_Segmentation.csv`
+- `Kavya_N_Y_Task3_Cluster_Summary.csv`
